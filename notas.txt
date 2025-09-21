@@ -1,0 +1,7 @@
+npm update -g create-next-app
+npx create-next-app 
+meu-primeiro-next
+
+
+
+npm run dev
